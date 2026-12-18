@@ -92,6 +92,15 @@ def t_make_data_patch():
     assert P[0, 0] == 0 and P[7, 7] == 108 and P[1, 1] == 12
 
 
+def t_cvd_colormap():
+    import cvd
+    good = [(68, 1, 84), (59, 82, 139), (33, 145, 140), (94, 201, 98), (253, 231, 37)]
+    row = cvd._swatches(good)
+    assert cvd._distinct(cvd.simulate(row, "deuteranopia"))
+    assert cvd._distinct(cvd.simulate(row, "protanopia"))
+    assert cvd._distinct(cvd.grayscale_test(row))
+
+
 def main() -> int:
     checks = [
         ("ppm_io round-trip", t_ppm_io),
@@ -104,6 +113,7 @@ def main() -> int:
         ("metrics: psnr/ssim sanity", t_metrics),
         ("cvd: red/green collapse under deuteranopia", t_cvd),
         ("budget: E6/E7 exact to the byte", t_budget_exact),
+        ("cvd colormap: viridis survives CVD + grayscale", t_cvd_colormap),
     ]
     ok = all(check(n, f) for n, f in checks)
     print("\n" + ("ALL CHECKS PASSED" if ok else "SOME CHECKS FAILED"))
