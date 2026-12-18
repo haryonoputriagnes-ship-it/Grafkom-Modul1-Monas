@@ -24,6 +24,9 @@ canonical Examples E6/E7 plus the committed data/ set.
   144 Hz :   6.9 ms/frame
 
 file                            WxH    decoded B    on-disk B   ratio
+alias_sweep.pgm             512x128       65,536       65,551   1.00x
+alias_sweep_filtered.pgm       256x64       16,384       16,398   1.00x
+alias_sweep_naive.pgm        256x64       16,384       16,398   1.00x
 checker.pgm                 256x256       65,536       65,551   1.00x
 crop_hifreq.ppm             128x128       49,152       49,167   1.00x
 crop_hifreq_original.ppm      128x128       49,152       49,167   1.00x
@@ -31,6 +34,25 @@ crop_smooth.ppm             128x128       49,152       49,167   1.00x
 crop_smooth_original.ppm      118x118       41,772       41,787   1.00x
 gradient.ppm                 512x64       98,304       98,318   1.00x
 gradient5.pgm                512x64       32,768       32,782   1.00x
+gradient5_dither.pgm         512x64       32,768       32,782   1.00x
+monas_00.ppm                960x720    2,073,600    2,073,615   1.00x
+monas_01.ppm                960x540    1,555,200    1,555,215   1.00x
+monas_02.ppm                960x640    1,843,200    1,843,215   1.00x
+monas_03.ppm                960x640    1,843,200    1,843,215   1.00x
+monas_04.ppm                960x640    1,843,200    1,843,215   1.00x
+monas_05.ppm                960x640    1,843,200    1,843,215   1.00x
+monas_06.ppm                960x640    1,843,200    1,843,215   1.00x
+monas_07.ppm                960x640    1,843,200    1,843,215   1.00x
+monas_08.ppm                960x720    2,073,600    2,073,615   1.00x
+monas_09.ppm               960x1127    3,245,760    3,245,776   1.00x
+monas_10.ppm                960x640    1,843,200    1,843,215   1.00x
+monas_11.ppm                960x620    1,785,600    1,785,615   1.00x
+monas_12.ppm                960x620    1,785,600    1,785,615   1.00x
+monas_13.ppm                960x540    1,555,200    1,555,215   1.00x
+monas_14.ppm                960x638    1,837,440    1,837,455   1.00x
+monas_15.ppm               960x1444    4,158,720    4,158,736   1.00x
+monas_16.ppm                320x240      230,400      230,415   1.00x
+monas_17.ppm                320x240      230,400      230,415   1.00x
 patch8.pgm                      8x8           64           75   0.85x
 photo_00.ppm                256x256      196,608      196,623   1.00x
 photo_01.ppm                256x256      196,608      196,623   1.00x
@@ -50,7 +72,7 @@ silhouette_flip.pgm         256x256       65,536       65,551   1.00x
 thumb_buggy.ppm             128x128       49,152       49,167   1.00x
 thumb_buggy_original.ppm      128x128       49,152       49,167   1.00x
 --------------------------------------------------------------------
-SET TOTAL                              3,171,180    3,171,549   1.00x
-decoded working set: 3.02 MiB   (at 4000x3000 RGB each: 858 MiB)
+SET TOTAL                             36,736,172   36,736,870   1.00x
+decoded working set: 35.03 MiB   (at 4000x3000 RGB each: 1614 MiB)
 
 ```
