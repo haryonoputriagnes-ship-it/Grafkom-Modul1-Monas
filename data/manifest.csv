@@ -1,19 +1,17 @@
 filename,width,height,on_disk_bytes,format,note
-monas_00.ppm,320,240,230415,PPM/P6,"Monas sudut front, fase 0, pencahayaan konsisten"
-monas_01.ppm,320,240,230415,PPM/P6,"Monas sudut left, fase 1, pencahayaan konsisten"
-monas_02.ppm,320,240,230415,PPM/P6,"Monas sudut right, fase 2, pencahayaan konsisten"
-monas_03.ppm,320,240,230415,PPM/P6,"Monas sudut front, fase 3, pencahayaan konsisten"
-monas_04.ppm,320,240,230415,PPM/P6,"Monas sudut left, fase 4, pencahayaan konsisten"
-monas_05.ppm,320,240,230415,PPM/P6,"Monas sudut right, fase 5, pencahayaan konsisten"
-monas_06.ppm,320,240,230415,PPM/P6,"Monas sudut front, fase 6, pencahayaan konsisten"
-monas_07.ppm,320,240,230415,PPM/P6,"Monas sudut left, fase 7, pencahayaan konsisten"
-monas_08.ppm,320,240,230415,PPM/P6,"Monas sudut right, fase 8, pencahayaan konsisten"
-monas_09.ppm,320,240,230415,PPM/P6,"Monas sudut front, fase 9, pencahayaan konsisten"
-monas_10.ppm,320,240,230415,PPM/P6,"Monas sudut left, fase 10, pencahayaan konsisten"
-monas_11.ppm,320,240,230415,PPM/P6,"Monas sudut right, fase 11, pencahayaan konsisten"
-monas_12.ppm,320,240,230415,PPM/P6,"Monas sudut front, fase 12, pencahayaan konsisten"
-monas_13.ppm,320,240,230415,PPM/P6,"Monas sudut left, fase 13, pencahayaan konsisten"
-monas_14.ppm,320,240,230415,PPM/P6,"Monas sudut right, fase 14, pencahayaan konsisten"
-monas_15.ppm,320,240,230415,PPM/P6,"Monas sudut front, fase 15, pencahayaan konsisten"
-monas_16.ppm,320,240,230415,PPM/P6,"Monas sudut left, fase 16, pencahayaan konsisten"
-monas_17.ppm,320,240,230415,PPM/P6,"Monas sudut right, fase 17, pencahayaan konsisten"
+monas_00.ppm,960,720,2073615,PPM/P6,Monas foto 1
+monas_01.ppm,960,540,1555215,PPM/P6,Monas foto 2
+monas_02.ppm,960,640,1843215,PPM/P6,Monas foto 3
+monas_03.ppm,960,640,1843215,PPM/P6,Monas foto 4
+monas_04.ppm,960,640,1843215,PPM/P6,Monas foto 5
+monas_05.ppm,960,640,1843215,PPM/P6,Monas foto 6
+monas_06.ppm,960,640,1843215,PPM/P6,Monas foto 7
+monas_07.ppm,960,640,1843215,PPM/P6,Monas foto 8
+monas_08.ppm,960,720,2073615,PPM/P6,Monas foto 9
+monas_09.ppm,960,1127,3245776,PPM/P6,Monas foto 10
+monas_10.ppm,960,640,1843215,PPM/P6,Monas foto 11
+monas_11.ppm,960,620,1785615,PPM/P6,Monas foto 12
+monas_12.ppm,960,620,1785615,PPM/P6,Monas foto 13
+monas_13.ppm,960,540,1555215,PPM/P6,Monas foto 14
+monas_14.ppm,960,638,1837455,PPM/P6,Monas foto 15
+monas_15.ppm,960,1444,4158736,PPM/P6,Monas foto 16
